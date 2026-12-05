@@ -242,9 +242,9 @@ export const experience: Role[] = [
         { text: "Ram first", href: "https://www.jdpower.com/business/press-releases/2021-us-initial-quality-study-iqs" },
         " for initial quality, and Dodge, whose Durango I also worked on, second.",
       ],
-      // Justin, Dec 4 2026: beyond the HUD's graphical requirement, he proposed layouts that reuse
-      // the configurables (ADAS, PRNDL, speedo...) shown 2 to 5 at a time, in standard and advanced
-      // views, centring dynamically by position; he sat with the UX designers to get it designed,
+      // Justin, Dec 4 2026: the requirement was 1 to 5 configurables (ADAS, PRNDL, speedo...) in
+      // standard and advanced layouts. Beyond it, he proposed making the configurables responsive to
+      // where they are positioned, centring dynamically; he sat with the UX designers to get it designed,
       // and steered the software engineer from per-configurable coordinates to preset enumerations.
       // Ram's release (id=21988): the HUD "makes its debut on an FCA vehicle and can show up to five
       // different content areas at once". Ram showcased it in the TRX's reveal video (Justin).
@@ -253,7 +253,7 @@ export const experience: Role[] = [
       [
         "The TRX\u2019s head-up display was ",
         { text: "the first on any FCA vehicle", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=21988" },
-        ", and I went a step past its spec. I proposed a responsive layout system, worked out with the UX designers, that shows two to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced views and centers itself on whatever is showing. Ram showcased it in the truck\u2019s reveal video.",
+        ". Its spec called for one to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced layouts. I went a step past it: I proposed making each readout respond to where it\u2019s placed, so every combination centers itself, and worked it out with the UX designers. Ram showcased it in the truck\u2019s reveal video.",
       ],
       // From his LinkedIn projects. TODO: confirm the 12.3″ cluster is in the 2025 Ram 1500.
       // Top Gear's US Car Awards 2027 went to the TRX SRT trim, not the Rumble Bee; added on
