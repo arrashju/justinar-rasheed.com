@@ -253,7 +253,7 @@ export const experience: Role[] = [
       [
         "The TRX\u2019s head-up display was ",
         { text: "the first on any FCA vehicle", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=21988" },
-        ", and I went a step past its spec. I proposed a layout system, worked out with the UX designers, that shows two to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced views and centers them on whatever is showing: the first auto-centering layout in our graphics software, built from named presets rather than coordinates for every readout. Ram showcased it in the truck\u2019s reveal video.",
+        ", and I went a step past its spec. I proposed a responsive layout system, worked out with the UX designers, that shows two to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced views and centers itself on whatever is showing. Ram showcased it in the truck\u2019s reveal video.",
       ],
       // From his LinkedIn projects. TODO: confirm the 12.3″ cluster is in the 2025 Ram 1500.
       // Top Gear's US Car Awards 2027 went to the TRX SRT trim, not the Rumble Bee; added on
