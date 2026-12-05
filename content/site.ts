@@ -254,7 +254,7 @@ export const experience: Role[] = [
       // He was the first to use auto-centering in the graphics software. Readouts per Ram's release:
       // speed, gear, speed limit, nav, lane departure / lane keep, adaptive cruise.
       [
-        "Took the TRX\u2019s head-up display, ",
+        "Took the 2021 TRX\u2019s head-up display, ",
         { text: "the first on any FCA vehicle", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=21988" },
         ", past its spec: readouts that adapt to their place in each layout, designed with UX and made possible by moving the team from fixed coordinates to named presets. Ram showcased it in the reveal video.",
       ],
