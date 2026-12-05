@@ -258,6 +258,21 @@ export const experience: Role[] = [
         { text: "Top Gear’s US Truck of the Year", href: "https://www.topgear.com/car-news/usa/best-cars-america-welcome-topgearcoms-us-car-awards-2027" },
         ".",
       ],
+      // Justin, Dec 4 2026: his first program. He took over mid-MY16 (no chance to change it then); the
+      // graphics did not follow the design office's (PDO) requirements, and he overhauled them for
+      // MY17, which he calls the MCA, to match exactly. He did logic and graphics then, and was put on
+      // graphics full-time afterward, with growing responsibility. He also worked on MY18, and his
+      // graphics carried over into the refreshed MY19 (Justin, Dec 4 2026), so the 2018 calendar-year
+      // jump (169,882 to 239,437, FCA's release) is vehicles with his work. Side by side, not "because". It was
+      // one of the first programs his team stopped working on: too few issues, so the same graphics
+      // carried over every year, well past MY19 (Justin, Dec 4 2026). The only program he can name
+      // whose work stopped while it was still selling. Sales fell in
+      // 2016-17 and jumped in 2018 with the MY19 refresh.
+      [
+        "My first program: the 2017\u20132018 Jeep Cherokee, where I overhauled the display graphics to match the design spec exactly. They needed so few fixes that we stopped work on them while the Cherokee was still on sale, and they carried over unchanged through the 2019 refresh and beyond. In 2018 its ",
+        { text: "sales rose 41%", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=20509" },
+        ", and I moved to graphics full-time.",
+      ],
       // TODO: confirm "25+" is the number you want shown.
       "Wrote the onboarding docs and processes that ramped 25+ engineers.",
     ],
