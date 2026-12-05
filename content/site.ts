@@ -222,10 +222,10 @@ export const experience: Role[] = [
         " of orders opening.",
       ],
       // Each figure links to the publisher's own page. J.D. Power's brand charts: Ram 18th in 2022
-      // (186 PP100), 2nd in 2023 (141), 1st in 2024 (148). The cluster launched before the 2023
-      // study (Justin). Side by side, not "because": IQS covers the whole vehicle.
+      // (186 PP100), 2nd in 2023 (141), 1st in 2024 (148). The cluster launched for MY23, the
+      // vehicles the 2023 study surveyed (Justin, Dec 4 2026). Side by side, not "because": IQS covers the whole vehicle.
       [
-        "Built the graphics software for Ram\u2019s all-new 12.3″ digital cluster. The year it launched, Ram climbed from ",
+        "Built the graphics software for Ram\u2019s all-new 12.3″ digital cluster, launched for the 2023 model year. That year Ram climbed from ",
         { text: "18th", href: "https://www.jdpower.com/business/press-releases/2022-us-initial-quality-study-iqs" },
         " to ",
         { text: "2nd", href: "https://www.jdpower.com/business/press-releases/2023-us-initial-quality-study-iqs" },
