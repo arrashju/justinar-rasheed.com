@@ -244,8 +244,11 @@ export const experience: Role[] = [
       ],
       // Justin, Dec 4 2026: the requirement was 1 to 5 configurables (ADAS, PRNDL, speedo...) in
       // standard and advanced layouts. Beyond it, he proposed making the configurables responsive to
-      // where they are positioned, centring dynamically; he sat with the UX designers to get it designed,
-      // and steered the software engineer from per-configurable coordinates to preset enumerations.
+      // where they are positioned, centring dynamically, horizontally and vertically, and relative to their
+      // neighbours (each configurable had an assigned location in every layout); he sat with the UX designers to get it designed,
+      // and steered the software engineer from per-configurable coordinates to preset enumerations,
+      // which is what made the responsive layouts possible (a later program, WL, used coordinates;
+      // never name it on the page).
       // Ram's release (id=21988): the HUD "makes its debut on an FCA vehicle and can show up to five
       // different content areas at once". Ram showcased it in the TRX's reveal video (Justin).
       // He was the first to use auto-centering in the graphics software. Readouts per Ram's release:
@@ -253,7 +256,7 @@ export const experience: Role[] = [
       [
         "The TRX\u2019s head-up display was ",
         { text: "the first on any FCA vehicle", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=21988" },
-        ". Its spec called for one to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced layouts. I went a step past it: I proposed making each readout respond to where it\u2019s placed, so every combination centers itself, and worked it out with the UX designers. Ram showcased it in the truck\u2019s reveal video.",
+        ". Its spec called for one to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced layouts. I went a step past it: I proposed making each readout adapt to its place in the layout and to whatever sits around it, and worked it out with the UX designers. That was only possible because I\u2019d convinced the team to define layouts as named presets, which tell each readout where it sits, instead of fixed coordinates, which don\u2019t. Ram showcased it in the truck\u2019s reveal video.",
       ],
       // From his LinkedIn projects. TODO: confirm the 12.3″ cluster is in the 2025 Ram 1500.
       // Top Gear's US Car Awards 2027 went to the TRX SRT trim, not the Rumble Bee; added on
