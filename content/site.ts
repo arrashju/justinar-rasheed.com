@@ -3,15 +3,15 @@
 
 export const site = {
   name: "Justin Ar-Rasheed",
-  title: "Design engineer · Cofounder of Need to Talk",
+  title: "Design engineer · In-vehicle displays and web apps",
   // The cut-out on the homepage cover (components/Cover.tsx).
   portrait: { src: "/portrait.webp", alt: "Justin Ar-Rasheed", width: 994, height: 879 },
   url: "https://justinar-rasheed.com",
   description:
-    "Design engineer building production web experiences at the seam of design and development.",
+    "Design engineer shipping production UI on in-vehicle displays at Stellantis, and the web apps behind Need to Talk.",
 
   intro: [
-    "I build production web experiences at the seam of design and development.",
+    "I build production UI at the seam of design and engineering: in-vehicle displays at Stellantis, and web apps at Need to Talk.",
     "Twelve years shipping production UI software, and five years designing and building web apps end to end.",
   ],
 
