@@ -212,7 +212,7 @@ export const experience: Role[] = [
       // Justin, Nov 11 2026: 19 shipped displays across 9 vehicle programs. On Ram he now works
       // only on the 12.3″ cluster. Dec 4 2026: on Ram every MY since 2021 except MY22; his Daytona
       // work starts with MY28, so it has not shipped yet.
-      "Shipped production display UI on 19 displays across 9 vehicle programs, on screens from 3.5″ to 16″. I\u2019ve worked on Ram every model year since 2021 (except 2022), now on its 12.3″ cluster, and I\u2019m building the Dodge Charger Daytona\u2019s 10″ and 16″ displays for the 2028 model year.",
+      "Shipped production display UI on 19 displays across 9 vehicle programs, from 3.5″ to 16″. On Ram every model year since 2021 (except 2022), now its 12.3″ cluster; next, the Dodge Charger Daytona\u2019s 10″ and 16″ displays for 2028.",
       // Justin, Dec 4 2026: the only graphics engineer on the Rumble Bee, whose one display is the
       // 12.3″ cluster. The sellout is Ram's own figure, as Carscoops reported it (Oct 2026). Say
       // "launching", not "shipped", until it reaches customers.
@@ -254,9 +254,9 @@ export const experience: Role[] = [
       // He was the first to use auto-centering in the graphics software. Readouts per Ram's release:
       // speed, gear, speed limit, nav, lane departure / lane keep, adaptive cruise.
       [
-        "The TRX\u2019s head-up display was ",
+        "Took the TRX\u2019s head-up display, ",
         { text: "the first on any FCA vehicle", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=21988" },
-        ". Its spec called for one to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced layouts. I went a step past it: I proposed making each readout adapt to its place in the layout and to whatever sits around it, and worked it out with the UX designers. That was only possible because I\u2019d convinced the team to define layouts as named presets, which tell each readout where it sits, instead of fixed coordinates, which don\u2019t. Ram showcased it in the truck\u2019s reveal video.",
+        ", past its spec: readouts that adapt to their place in each layout, designed with UX and made possible by moving the team from fixed coordinates to named presets. Ram showcased it in the reveal video.",
       ],
       // From his LinkedIn projects. TODO: confirm the 12.3″ cluster is in the 2025 Ram 1500.
       // Top Gear's US Car Awards 2027 went to the TRX SRT trim, not the Rumble Bee; added on
@@ -285,7 +285,7 @@ export const experience: Role[] = [
       // whose work stopped while it was still selling. Sales fell in
       // 2016-17 and jumped in 2018 with the MY19 refresh.
       [
-        "My first program: the 2017\u20132018 Jeep Cherokee, where I overhauled the display graphics to match the design spec exactly. They needed so few fixes that we stopped work on them while the Cherokee was still on sale, and they carried over unchanged through the 2019 refresh and beyond. In 2018 its ",
+        "My first program: the 2017\u20132018 Jeep Cherokee. I overhauled its display graphics to spec, and they needed so few fixes that they carried over unchanged for years, past the 2019 refresh. In 2018 its ",
         { text: "sales rose 41%", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=20509" },
         ", and I moved to graphics full-time.",
       ],
