@@ -242,6 +242,19 @@ export const experience: Role[] = [
         { text: "Ram first", href: "https://www.jdpower.com/business/press-releases/2021-us-initial-quality-study-iqs" },
         " for initial quality, and Dodge, whose Durango I also worked on, second.",
       ],
+      // Justin, Dec 4 2026: beyond the HUD's graphical requirement, he proposed layouts that reuse
+      // the configurables (ADAS, PRNDL, speedo...) shown 2 to 5 at a time, in standard and advanced
+      // views, centring dynamically by position; he sat with the UX designers to get it designed,
+      // and steered the software engineer from per-configurable coordinates to preset enumerations.
+      // Ram's release (id=21988): the HUD "makes its debut on an FCA vehicle and can show up to five
+      // different content areas at once". Ram showcased it in the TRX's reveal video (Justin).
+      // He was the first to use auto-centering in the graphics software. Readouts per Ram's release:
+      // speed, gear, speed limit, nav, lane departure / lane keep, adaptive cruise.
+      [
+        "The TRX\u2019s head-up display was ",
+        { text: "the first on any FCA vehicle", href: "https://media.stellantisnorthamerica.com/newsrelease.do?id=21988" },
+        ", and I went a step past its spec. I proposed a layout system, worked out with the UX designers, that shows two to five readouts (speed, gear, speed limit, navigation, driver assist) in standard and advanced views and centers them on whatever is showing: the first auto-centering layout in our graphics software, built from named presets rather than coordinates for every readout. Ram showcased it in the truck\u2019s reveal video.",
+      ],
       // From his LinkedIn projects. TODO: confirm the 12.3″ cluster is in the 2025 Ram 1500.
       // Top Gear's US Car Awards 2027 went to the TRX SRT trim, not the Rumble Bee; added on
       // Justin's say-so (Nov 10 2026). TODO: confirm the TRX SRT ships the 12.3″ cluster.
