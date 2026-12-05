@@ -211,7 +211,7 @@ export const experience: Role[] = [
     points: [
       // Justin, Nov 11 2026: 19 shipped displays across 9 vehicle programs. On Ram he now works
       // only on the 12.3″ cluster.
-      "Shipped production display UI on 19 displays across 9 vehicle programs, on screens from 3.5″ to 16″. Currently the Dodge Charger Daytona\u2019s 10″ and 16″ displays and Ram\u2019s 12.3″ cluster.",
+      "Shipped production display UI on 19 displays across 9 vehicle programs, on screens from 3.5″ to 16″. Currently Ram\u2019s 12.3″ cluster and the Dodge Charger Daytona\u2019s 10″ and 16″ displays.",
       // Justin, Dec 4 2026: the only graphics engineer on the Rumble Bee, whose one display is the
       // 12.3″ cluster. The sellout is Ram's own figure, as Carscoops reported it (Oct 2026). Say
       // "launching", not "shipped", until it reaches customers.
