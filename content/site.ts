@@ -210,8 +210,9 @@ export const experience: Role[] = [
     dates: "2014 – present",
     points: [
       // Justin, Nov 11 2026: 19 shipped displays across 9 vehicle programs. On Ram he now works
-      // only on the 12.3″ cluster.
-      "Shipped production display UI on 19 displays across 9 vehicle programs, on screens from 3.5″ to 16″. Currently Ram\u2019s 12.3″ cluster and the Dodge Charger Daytona\u2019s 10″ and 16″ displays.",
+      // only on the 12.3″ cluster. Dec 4 2026: on Ram every MY since 2021 except MY22; his Daytona
+      // work starts with MY28, so it has not shipped yet.
+      "Shipped production display UI on 19 displays across 9 vehicle programs, on screens from 3.5″ to 16″. I\u2019ve worked on Ram every model year since 2021 except 2022, now on its 12.3″ cluster, and I\u2019m building the Dodge Charger Daytona\u2019s 10″ and 16″ displays for the 2028 model year.",
       // Justin, Dec 4 2026: the only graphics engineer on the Rumble Bee, whose one display is the
       // 12.3″ cluster. The sellout is Ram's own figure, as Carscoops reported it (Oct 2026). Say
       // "launching", not "shipped", until it reaches customers.
