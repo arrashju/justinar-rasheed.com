@@ -18,18 +18,21 @@ const light = {
   nameBottom: "#38383f",
 };
 
+// Need to Talk's dark ramp, tinted toward its brand blue (hue ~220): the case study's shots are
+// that app's dark theme, so a neutral gray frame made them read cold. bg is the app's floor,
+// surface its card plane, which is the shots' own ground, so a shot sits flush on a card.
 const dark: typeof light = {
-  bg: "#0e0e10",
-  ink: "#ececef",
+  bg: "#0d0f13",
+  ink: "#e8ecf1",
   inkHover: "#ffffff",
-  secondary: "#a3a3ab",
-  tertiary: "#8a8a93",
-  border: "#25252a",
-  surface: "#17171a",
+  secondary: "#a1a8b3",
+  tertiary: "#888f9a",
+  border: "#262a31",
+  surface: "#15181d",
   accent: "#8faaff",
   selection: "rgba(143, 170, 255, 0.22)",
-  nameTop: "#f2f2f4",
-  nameBottom: "#cacad1",
+  nameTop: "#f0f3f6",
+  nameBottom: "#c6ccd5",
 };
 
 const toVars = (palette: typeof light) =>
